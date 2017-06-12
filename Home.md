@@ -1,4 +1,4 @@
-!! KBVault User Guide
+# KBVault User Guide
 
 * [[Basic Installation]]
 * [[Detailed Installation]]
