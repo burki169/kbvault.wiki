@@ -1,4 +1,5 @@
-## Table Of Contents
+## KBVault User Guide 
+### Table Of Contents
 
 * [[Basic Installation]]
 * [[Detailed Installation]]
