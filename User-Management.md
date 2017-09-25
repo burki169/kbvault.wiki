@@ -9,6 +9,6 @@ To add a New User perform the following:
 *  Type a password for the user
 *  Using the Role dropdown box, choose the users Role (in this example Admin)
 
-![](https://2b-proje-evi.github.io/kbvault/docs/images/AddUserStep1.jpg)
+![](https://burki169.github.io/kbvault/docs/images/AddUserStep1.jpg)
 
-![](https://2b-proje-evi.github.io/kbvault/docs/images/AddUserStep2.jpg)
+![](https://burki169.github.io/kbvault/docs/images/AddUserStep2.jpg)
