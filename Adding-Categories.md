@@ -6,4 +6,4 @@ To add a Category, or Subcategory perform the following:
 * If the Category is to be a Subcategory, then use the Place Category Under dropdown to select the Parent Category
 * If the Category is to marked as Hot, then check the 'Hot Category' checkbox
 
-![](https://2b-proje-evi.github.io/kbvault/docs/images/AddCatagory.jpg)
+![](https://burki169.github.io/kbvault/docs/images/AddCatagory.jpg)
