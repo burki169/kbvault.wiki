@@ -1,6 +1,6 @@
 The System Settings can be accessed from the Dashboard by clicking on Settings on the right side.  See the diagram below for what each setting does.
 
-![](https://2b-proje-evi.github.io/kbvault/docs/images/SettingsDiagRev2.jpg)
+![](https://burki169.github.io/kbvault/docs/images/SettingsDiagRev2.jpg)
 
 *  The Compnay Name is for the name of your company or organization (this will be shown on the title bar as well as each page)
 *  The Tag Line can be used to define the sites name or purpose
