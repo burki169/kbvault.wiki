@@ -16,14 +16,14 @@ Once you apply the hotfix and restarted site, the MVC site worked properly.
 
 If you perform a search and get the error "Object reference not set to and instance of an object." then your Article Prefix hasn't been set under Settings. 
 
-![](https://2b-proje-evi.github.io/kbvault/docs/images/SearchError.jpg)
+![](https://burki169.github.io/kbvault/docs/images/SearchError.jpg)
 
 +*THE FIX:*+
 
  You can either edit the dbo.Settings table and remove the NULL value, or use the Dashboard and change the Article Prefix to anything but a blank entry.
 
 * Locate and edit the *dbo.settings* table
-![](https://2b-proje-evi.github.io/kbvault/docs/images/ModStep1.jpg)
+![](https://burki169.github.io/kbvault/docs/images/ModStep1.jpg)
 
 * Change *NULL* value to anything, even leaving it blank
-![](https://2b-proje-evi.github.io/kbvault/docs/images/ModStep2.jpg)
+![](https://burki169.github.io/kbvault/docs/images/ModStep2.jpg)
