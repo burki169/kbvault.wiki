@@ -2,4 +2,4 @@ You can integrate AD Authentication by using ADFS and Azure.  This process is fo
 
 Click here to download a PDF copy of the [How To Guide](https://2b-proje-evi.github.io/kbvault/docs/files/KBVault-AzureAD-Rev1_3.pdf)
 
-![](https://2b-proje-evi.github.io/kbvault/docs/images/ADFSLogin.jpg)
+![](https://burki169.github.io/kbvault/docs/images/ADFSLogin.jpg)
