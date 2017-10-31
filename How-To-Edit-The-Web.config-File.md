@@ -1,6 +1,9 @@
-### Look for this section a few lines from the top of the web.config file:
+### Connection strings are moved to ConnectionStrings.config under App_Config folder, 
+
+In that file you can update the connection string with your own database configuration. 
 
 `<connectionStrings>`
+
 `<add name="KbVaultEntities" connectionString="metadata=res:///KBVaultEntityModel.csdl|res:///KBVaultEntityModel.ssdl|res://*/KBVaultEntityModel.msl;provider=System.Data.SqlClient;provider connection string=&quot;data source=.\sqlexpress;initial catalog=kbvault;integrated security=True;multipleactiveresultsets=True;application name=EntityFramework&quot;" providerName="System.Data.EntityClient" />`
 `</connectionStrings>`
 
