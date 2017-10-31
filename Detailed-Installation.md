@@ -19,7 +19,7 @@
 10.  Copy the contents of the downloaded kbvault folder ![](https://burki169.github.io/kbvault/docs/images/InstallStep11.jpg)
 11.  Paste the contents into c:\inetpub\wwwroot ![](https://burki169.github.io/kbvault/docs/images/InstallStep12.jpg)
 12.  Edit the App_Config\ConnectionStrings.config file ![](https://burki169.github.io/kbvault/docs/images/connection-strings.PNG)
-13.  Locate the section that says <connectionString> and then scroll to the right ![](https://burki169.github.io/kbvault/docs/images/InstallStep14.jpg)
+13.  Locate the section that says <connectionString> and then scroll to the right ![](https://burki169.github.io/kbvault/docs/images/connection-strings-content.png)
 14.  Find the part that says source=.\sqlexpress; (where .\ represents localhost and sqlexpress represents the SQL database instance name ![](https://burki169.github.io/kbvault/docs/images/InstallStep15.jpg)
 15.  To idintify your SQL instance name load services.msc and locate the SQL Server service (in this example the Instance name is DEV) ![](https://burki169.github.io/kbvault/docs/images/InstallStep16.jpg)
 16.  Change the source=.\ to match your environment ![](https://burki169.github.io/kbvault/docs/images/InstallStep17.jpg)
