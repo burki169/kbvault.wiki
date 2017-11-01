@@ -2,7 +2,7 @@
 
 *REQUIREMENTS:*
 
-* MSSQL or MSSQL Express 2011 or higher
+* MSSQL 2011 or higher (any edition will work fine)
 * SQL Management Studio
 * IIS 7 or higher
 * Basic understanding of SQL, IIS, and Service accounts
