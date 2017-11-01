@@ -53,7 +53,7 @@
 
 ![](https://burki169.github.io/kbvault/docs/images/connection-strings-content.PNG)
 
-13.  Find the part that says source=.\sqlexpress; (where .\ represents localhost and sqlexpress represents the SQL database instance name 
+13.  Find the part that says source=(local); (where (local) the SQL database instance on your local machine. 
 
 ![](https://burki169.github.io/kbvault/docs/images/InstallStep15.jpg)
 
@@ -61,7 +61,7 @@
 
 ![](https://burki169.github.io/kbvault/docs/images/InstallStep16.jpg)
 
-15.  Change the source=.\ to match your environment 
+15.  Change the source=(local) to match your environment or leave it as (local) to use default MSSQL instance
 
 ![](https://burki169.github.io/kbvault/docs/images/InstallStep17.jpg)
 
