@@ -19,8 +19,6 @@
 
 3. Browse to the Install folder and double click on the default_kbvault script this will open SQL Management studio 
 
-![](https://burki169.github.io/kbvault/docs/images/InstallStep4.jpg)
-
 4. Create a new database by right clicking on Databases and selecting New Database 
 
 ![](https://burki169.github.io/kbvault/docs/images/InstallStep5.jpg)
@@ -37,7 +35,7 @@
 
 ![](https://burki169.github.io/kbvault/docs/images/InstallStep8.jpg)
 
-8.  Execute update scripts under Install folder 
+8.  Execute update scripts under **Install **folder 
 
 9.  Copy the contents of the downloaded kbvault folder 
 
